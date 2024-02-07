@@ -1,0 +1,21 @@
+Installing upgrades should be part of the daily housekeeping of a Linux system.
+
+Although, the `-y` option implies every confirmation is answered _yes_, there are still some questions to be answered.
+
+(Nam Nguyen @ stackoverflow](https://stackoverflow.com/questions/24926985/force-no-prompt-in-apt-get-upgrade-or-apt-get-dist-upgrade) found a solution I'd like to share:
+1. there some additional options `apt-get` can use
+2. at least one environmental setting also controls it
+
+in detail:
+1. use `-o Dpkg::Options::='--force-confdef'` and `-o Dpkg::Options::='--force-confold'` to keep definitly the old configurations and conf files
+2. setting `DEBIAN_FRONTEND='noninteractive'` before calling `apt-get` to suppress any frontend activity
+
+so doing really silent upgrades look like:
+ 
+`DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' upgrade`
+
+or 
+
+`DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade`
+      
+
