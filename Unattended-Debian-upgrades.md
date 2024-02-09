@@ -19,3 +19,14 @@ or
 `DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade`
       
 
+# do upgrades to new versions
+Debian does not provide a whole script like `do-release-upgrade` on ubuntu. Upgrading means therefore some manual steps
+
+1. install all updates and upgrades of the current version and cleanup the deprectated and the cache
+
+    sudo su    
+    apt-get update
+
+* for _Debian 12 (bookwork) => Debian 13 (trixie)_
+
+    `sed -i 's/bookworm/trixie/' /etc/apt/sources.list`
