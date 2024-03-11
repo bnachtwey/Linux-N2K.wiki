@@ -12,12 +12,30 @@ in detail:
 
 so doing really silent upgrades look like:
  
-`DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' upgrade`
+    DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' upgrade`
 
 or 
 
-`DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade`
+    DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade`
       
+## extending bash with simple upgrade commands
+unfortunately using an `alias` does not work. BUT defining functions inside the `.bashrc` does :-)
+
+    echo "# adding silent / unattened upgrade functions" >> /root/.bashrc
+    sudo tee -a /root/.bashrc > /dev/null <<EOT
+    silent_upgrade()
+    {
+      apt-get update
+      DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' upgrade
+    }
+    silent_distupgrade()
+    {
+      apt-get update
+      DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade
+    }
+    EOT
+
+
 
 # do upgrades to new versions
 Debian does not provide a whole script like `do-release-upgrade` on ubuntu. Upgrading means therefore some manual steps
