@@ -18,7 +18,7 @@ or
 
     DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade`
       
-## extending bash with simple upgrade commands
+### extending bash with simple upgrade commands
 unfortunately using an `alias` does not work. BUT defining functions inside the `.bashrc` does :-)
 
     sudo tee -a /root/.bashrc > /dev/null <<EOT
