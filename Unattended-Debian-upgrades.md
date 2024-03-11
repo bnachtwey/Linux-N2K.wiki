@@ -21,8 +21,8 @@ or
 ## extending bash with simple upgrade commands
 unfortunately using an `alias` does not work. BUT defining functions inside the `.bashrc` does :-)
 
-    echo "# adding silent / unattened upgrade functions" >> /root/.bashrc
     sudo tee -a /root/.bashrc > /dev/null <<EOT
+    # adding silent / unattened upgrade functions
     silent_upgrade()
     {
       apt-get update
