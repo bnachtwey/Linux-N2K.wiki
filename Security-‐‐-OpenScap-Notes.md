@@ -17,21 +17,28 @@ but missing:
 
     ^  package name  ^ enhanced ^ high ^ intermediary ^ minimal ^
     | :------------: | :------: | :--: | :----------: | :-----: |
-    | dnf-automatic  | +        |
-    | rsyslog-gnutls | +        |    
-    | sudo           | +        |
-    | aide           | +        |
-    | chrony         | +        |
-    | talk-server    | -        |
-    | rsh            | -        |
-    | telnet         | -        |
-    | sendmail       | -        |
-    | dhcp-server    | -        |
-    | xinetd         | -        |
-    | tftp-server    | -        |
-    | talk           | -        |
-    | rsh-server     | -        |
-    | ypbind         | -        |
-    | ypserv         | -        |
-    | tftp           | -        |
-    | telnet-server  | -        |
+    | aide           | (++++)      |
+    | dnf-automatic  | (++++)      |
+    | chrony         | (++)        |
+    | rsyslog-gnutls | (++)        |    
+    | sudo           | (++)        |
+    | dhcp-server    | (--)        |
+    | rsh            | (--)        |
+    | rsh-server     | (--)        |
+    | sendmail       | (--)        |
+    | talk           | (--)        |
+    | talk-server    | (--)        |
+    | telnet         | (--)        |
+    | telnet-server  | (--)        |
+    | tftp           | (--)        |
+    | tftp-server    | (--)        |
+    | xinetd         | (--)        |
+    | ypbind         | (--)        |
+    | ypserv         | (--)        |
+    |
+    | openscap            | !!! |
+    | openscap-scanner    | !!! |
+    | scap-security-guide | !!! |
+    | python3-dasbus      | --- |
+    | setroubleshoot-plugins | --- |
+    | setroubleshoot-server  | --- |
