@@ -22,16 +22,16 @@ but missing:
     | sudo           | +
     | aide           | +
     | chrony         | +
-    | talk-server   | -
-    | rsh           | -
-    | telnet        | -
-    | sendmail      | -
-    | dhcp-server   | -
-    | xinetd        | -
-    | tftp-server   | -
-    | talk          | - 
-    | rsh-server    | -
-    | ypbind        | -
-    | ypserv        | -
-    | tftp          | -
-    | telnet-server | - 
+    | talk-server    | -
+    | rsh            | -
+    | telnet         | -
+    | sendmail       | -
+    | dhcp-server    | -
+    | xinetd         | -
+    | tftp-server    | -
+    | talk           | - 
+    | rsh-server     | -
+    | ypbind         | -
+    | ypserv         | -
+    | tftp           | -
+    | telnet-server  | - 
