@@ -17,21 +17,21 @@ but missing:
 
     ^  package name  ^ enhanced ^ high ^ intermediary ^ minimal ^
     | :------------: | :------: | :--: | :----------: | :-----: |
-    | dnf-automatic  | +
-    | rsyslog-gnutls | +    
-    | sudo           | +
-    | aide           | +
-    | chrony         | +
-    | talk-server    | -
-    | rsh            | -
-    | telnet         | -
-    | sendmail       | -
-    | dhcp-server    | -
-    | xinetd         | -
-    | tftp-server    | -
-    | talk           | - 
-    | rsh-server     | -
-    | ypbind         | -
-    | ypserv         | -
-    | tftp           | -
-    | telnet-server  | - 
+    | dnf-automatic  | +        |
+    | rsyslog-gnutls | +        |    
+    | sudo           | +        |
+    | aide           | +        |
+    | chrony         | +        |
+    | talk-server    | -        |
+    | rsh            | -        |
+    | telnet         | -        |
+    | sendmail       | -        |
+    | dhcp-server    | -        |
+    | xinetd         | -        |
+    | tftp-server    | -        |
+    | talk           | -        |
+    | rsh-server     | -        |
+    | ypbind         | -        |
+    | ypserv         | -        |
+    | tftp           | -        |
+    | telnet-server  | -        |
