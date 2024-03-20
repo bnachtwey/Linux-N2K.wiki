@@ -43,4 +43,4 @@
 ### Walkthrough
 1. Install openscap
    `dnf install scap-workbench`
-   adds about 43 further packages :-)
+   adds about [43 further packages](https://github.com/bnachtwey/Linux-N2K/blob/main/Security/OpenSCAP/add-packages.txt) :-)
