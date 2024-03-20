@@ -41,6 +41,16 @@
    ```
 
 ### Walkthrough
-1. Install openscap
-   `dnf install scap-workbench`
-   adds about [43 further packages](https://github.com/bnachtwey/Linux-N2K/blob/main/Security/OpenSCAP/add-packages.txt) :-)
+1. Install openscap <br>
+   `dnf install scap-workbench`<br>
+   .. adds [43 further packages](https://github.com/bnachtwey/Linux-N2K/blob/main/Security/OpenSCAP/add-packages.txt) :-)<br>
+   .. and offers some tools, e.g.:
+   - `/usr/bin/oscap`
+   - `/usr/bin/oscap-chroot`
+   - `/usr/bin/oscap-podman`
+   - `/usr/bin/oscap-ssh`
+   - `/usr/bin/oscap-vm`
+   - `/usr/bin/scap-as-rpm`
+   - **`/usr/bin/scap-workbench` => GUI for scanning!**
+
+2. 
