@@ -1,5 +1,6 @@
 # OpenSCAP 
 ## Run through the [example Guide](https://www.open-scap.org/getting-started/)
+- [Alternative Walkthrough](https://centlinux.com/openscap-vulnerability-scan/)
 ### Assumptions / Setup
 - Plain RockyLinux 9.3
     ```
@@ -27,6 +28,7 @@
     sudo useradd -c "Testuser 4 OpenScap" -U -m -G wheel -s /bin/bash ost 
     echo "ost:<PASSWORD>" | sudo /sbin/chpasswd
     ```
+  - for reasons of convenience, a ssh-key is installed
 - standard _single filesystem_ approach:
    ```
    $ df -h
@@ -53,4 +55,34 @@
    - `/usr/bin/scap-as-rpm`
    - **`/usr/bin/scap-workbench` => GUI for scanning!**
 
-2. 
+2. Selecting a Security Policy<br>
+    ```
+    [ost@rl93 OpenScap]$ ls -1 /usr/share/xml/scap/ssg/content/ssg-*-ds.xml
+    /usr/share/xml/scap/ssg/content/ssg-rhel9-ds.xml
+    /usr/share/xml/scap/ssg/content/ssg-rl9-ds.xml
+    ```
+3. Selecting a Profile <br>
+    ```
+    [ost@rl93 OpenScap]$ oscap info /usr/share/xml/scap/ssg/content/ssg-r9-ds.xml
+    ```
+4. Do scan using a profile
+- _default profile without any rules_<br>
+     ```   
+     oscap xccdf eval --datastream-id scap_org.open-scap_datastream_from_xccdf_ssg-rhel9-xccdf.xml --xccdf-id scap_org.open-scap_cref_ssg-rhel9-xccdf.xml --oval-results --results /tmp/xccdf-results.xml --results-arf /tmp/arf.xml --report /tmp/report.html /tmp/scap-workbench-kFbFwO/ssg-rl9-ds.xml
+- __<br>
+     ```
+     oscap xccdf eval --datastream-id scap_org.open-scap_datastream_from_xccdf_ssg-rhel9-xccdf.xml --xccdf-id scap_org.open-scap_cref_ssg-rhel9-xccdf.xml --profile xccdf_org.ssgproject.content_profile_pci-dss --oval-results --results /tmp/xccdf-results.xml --results-arf /tmp/arf.xml --report /tmp/report.html /tmp/scap-workbench-kFbFwO/ssg-rl9-ds.xml
+     ```
+
+---
+
+2. run the Workbench: `/usr/bin/scap-workbench` => no root access needed??
+
+
+***
+# Additional Remarks on Debian
+- not really included in OpenSCAP
+- OVAL-pattern are hosted by _Debian_ itself, not included in package
+  - find a step-by-step guide [here](https://www.server-world.info/en/note?os=Debian_12&p=openscap)
+- Report just lists all known issues for Debian -- regardless if the packages are installed or not
+- Advise _Scan result is renerated as HTML report, you should verify it and try to improve your Debian System as much as possible._ is of poor value :-(
