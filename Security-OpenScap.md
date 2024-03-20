@@ -1,5 +1,5 @@
 # OpenSCAP 
-## Run through the example guide
+## Run through the [example Guide](https://www.open-scap.org/getting-started/)
 ### Assumptions / Setup
 - Plain RockyLinux 9.3
     ```
@@ -22,8 +22,25 @@
     REDHAT_SUPPORT_PRODUCT="Rocky Linux"
     REDHAT_SUPPORT_PRODUCT_VERSION="9.3"
     ```
-- local user `ost`, who's added to the "wheel" group
+- local user `ost`, who's added to the _wheel_ group
     ```
     sudo useradd -c "Testuser 4 OpenScap" -U -m -G wheel -s /bin/bash ost 
     echo "ost:<PASSWORD>" | sudo /sbin/chpasswd
     ```
+- standard _single filesystem_ approach:
+   ```
+   $ df -h
+   Filesystem           Size  Used Avail Use% Mounted on
+   devtmpfs             4.0M     0  4.0M   0% /dev
+   tmpfs                888M     0  888M   0% /dev/shm
+   tmpfs                356M  5.5M  350M   2% /run
+   /dev/mapper/rl-root   17G  4.6G   13G  27% /
+   /dev/sda1            960M  512M  449M  54% /boot
+   tmpfs                178M   52K  178M   1% /run/user/42
+   tmpfs                178M   36K  178M   1% /run/user/1000
+   ```
+
+### Walkthrough
+1. Install openscap
+   `dnf install scap-workbench`
+   adds about 43 further packages :-)
