@@ -12,6 +12,9 @@ Although Microsoft announces the new _Microsoft Teams progressive web app (PWA)_
 
 **Probably “progressive WebApp” actually stands for a pure (classic) web-based solution and the two “Download App” buttons were simply overlooked during the revision?**
 
+### No Workaround using WINE
+I also tried to install teams using WINE and the [MSIX installer](https://go.microsoft.com/fwlink/?linkid=2187327) .. but it fails also :-(
+
 ### Conclusion on MS Teams
 So the only way seems to be the traditionally established use via web browser :shrug: 
 
