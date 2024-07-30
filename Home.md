@@ -43,3 +43,4 @@ Sure I could also just bookmarks all the stuff, BUT having this wiki I can share
 
 ## Further Web based ressources
 - [FOSSWELT ist ein Zusammenschluss von verschiedenen deutschsprachigen Plattformen und Projekten aus dem Bereich Freie Software.](https://fosswelt.org/)
+- [LinuxFOSS -- Anleitungen und HowTos rund um Linux](https://linuxfoss.de/)
