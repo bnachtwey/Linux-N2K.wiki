@@ -31,7 +31,7 @@ or
 
     DEBIAN_FRONTEND='noninteractive' apt-get -y -o Dpkg::Options::='--force-confdef' -o Dpkg::Options::='--force-confold' dist-upgrade`
       
-### extending bash with simple upgrade commands
+## extending bash with simple upgrade commands
 unfortunately using an `alias` does not work. BUT defining functions inside the `.bashrc` does :-)
 
     sudo tee -a /root/.bashrc > /dev/null <<EOT
@@ -48,9 +48,9 @@ unfortunately using an `alias` does not work. BUT defining functions inside the 
     }
     EOT
 
+***
 
-
-# do upgrades to new versions
+# do dist-upgrades to new versions
 Debian does not provide a whole script like `do-release-upgrade` on ubuntu. Upgrading means therefore some manual steps
 
 1. install all updates and upgrades of the current version and cleanup the deprectated and the cache
