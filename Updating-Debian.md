@@ -1,3 +1,16 @@
+# Force apt using IPv4 only
+Sometimes  `apt` fails due to IPv6 issues, then warnings like this are issued:
+```
+echo 'Acquire::ForceIPv4 "true";' | sudo tee /etc/apt/apt.conf.d/99force-ipv4
+```
+Workaround: Force apt to use _IPv4_ only:
+```
+echo 'Acquire::ForceIPv4 "true";' | sudo tee /etc/apt/apt.conf.d/99force-ipv4
+```
+
+***
+
+# Unattended Debian upgrades
 Installing upgrades should be part of the daily housekeeping of a Linux system.
 
 Although, the `-y` option implies every confirmation is answered _yes_, there are still some questions to be answered.
