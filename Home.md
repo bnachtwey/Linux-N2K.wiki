@@ -18,6 +18,10 @@ Sure I could also just bookmarks all the stuff, BUT having this wiki I can share
 * Virtual Box on Debian
   * Installing Virtualbox on a host using SecureBoot causes some problems, [here](VirtualBox-and-SecureBoot) is a HowTo cope with it.
 
+## Container
+
+* Notes on `podman`
+
 ## Linux internals
 * Kernel stuff
   * [Managing _Machine Owner Keys_](kernel-Managing-Machine-Owner-Keys) (needed for Kernel modules)
