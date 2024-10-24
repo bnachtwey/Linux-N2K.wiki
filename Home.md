@@ -34,9 +34,6 @@ Sure I could also just bookmarks all the stuff, BUT having this wiki I can share
 
 ## Security
   * [Notes on](Security-OpenScap) [OpenScap](https://www.open-scap.org/)
-## using (deprecated) Tools
-* [Installing EPEL9 on RHEL](epel9)
-  * screen
 
 ## Further Stuff "Nice2Know"
 - [Delayed (SAN-)Mount](delayed-mount)
