@@ -10,9 +10,6 @@ Sure I could also just bookmarks all the stuff, BUT having this wiki I can share
 * Firewall
   * [`iptables`](network-iptables)
 
-### Network analysis
-* [nmap Examples](utils-nmap)
-
 ## Virtualization
 
 * Virtual Box on Debian
