@@ -2,12 +2,6 @@
 This Wiki is intended to collect and share any kinds of Tricks, Hints and HowTos I really liked using Linux :-)
 Sure I could also just bookmarks all the stuff, BUT having this wiki I can share it and I'm independent from cross-browser synchronization ... and can add some personal remarks ;-) 
 
-## Network 
-### Administration
-
-* DHCP + DNS
-  * [Setting up a KEA dhcp server with several connected NICs serving differents nets](network-DHCP)
-
 
 ## Virtualization
 
