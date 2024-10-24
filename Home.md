@@ -7,8 +7,7 @@ Sure I could also just bookmarks all the stuff, BUT having this wiki I can share
 
 * DHCP + DNS
   * [Setting up a KEA dhcp server with several connected NICs serving differents nets](network-DHCP)
-* Firewall
-  * [`iptables`](network-iptables)
+
 
 ## Virtualization
 
